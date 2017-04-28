@@ -1,3 +1,3 @@
-**Welcome to the Canine Music Wiki!**
+# Welcome to the Canine Music Wiki!
 
 _Stuff will be here eventually._
